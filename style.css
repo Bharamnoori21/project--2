@@ -1,0 +1,544 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.title{
+       margin:auto;
+    box-shadow: 0px 0px 30px rgba(38, 38, 38, 0.2);
+    padding: 1rem;
+    max-width:88rem ;
+    height: 520rem;
+    border-radius: 20px;
+    /* width:60rem ; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+
+.box11{
+   
+    border-bottom: 1px solid rgb(124, 125, 127);
+    display: flex;
+    gap: 20rem;
+    position: relative;
+    top: 3rem;
+}
+.item1 img{
+  width: 30px;
+  border-radius: 30%;
+
+}
+.item2,ul,li{
+    display: flex;
+     gap: 35px;
+     font-size: large;
+}
+.item3 button{
+    width:5.5rem ;
+    height: 2rem;
+    border-radius: 2rem;
+    
+}
+.item3,button,a{
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* section 2 */
+.box22{
+    text-align: center;
+    margin-top: 60px;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.shop11 h1{
+  line-height: 5rem;
+  font-size: 4rem; 
+  color: rgb(101, 98, 98); 
+  font-style: italic;
+}
+
+
+.shop22 button{
+   width:5.5rem ;
+    height: 2rem;
+    border-radius: 2rem;
+    background-color: black;
+   
+}
+.shop22 button a{
+ text-decoration: none;
+    font-size: 16px;
+     color: white;
+}
+.shop33 img{
+    width: 300px;
+    height: 600px;
+}
+.shop33 p{
+    font-size: 25px;
+    text-align: left;
+    position: relative;
+    left: 15rem;
+    top: 4rem;
+} 
+.shop33 p span{
+    color: lightslategray;
+}
+
+
+/* section 3 */
+.usd24{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    
+
+
+}
+.ttp11{
+    background-color: rgb(238, 237, 237);
+    /* box-shadow: 50px 20px 40px 10px; */
+    box-shadow:  0px 0px 30px rgba(38, 38, 38, 0.2);
+    border-radius:20px ;
+    padding: 0.5rem;
+    
+}
+.ttp11 img{
+   width: 20rem;
+   height: 20rem;
+   border-radius: 20px;
+}
+
+.ttp11 button{
+     width:8rem ;
+    height: 2rem;
+    border-radius: 2rem;
+    position: relative;
+    left:11rem ;
+    top: -1.5rem;
+    
+}
+/* section4 */
+
+
+
+
+.box14{
+     padding-top: 10rem;
+    display: flex;
+    position:relative ;
+    left: 4rem;
+    top: -2rem;
+    font-size: 1.4rem;
+}
+.box14 button{
+    width: 8rem;
+    height: 2.5rem;
+    border-radius: 1.5rem;
+    position: relative;
+    left: 25rem;
+    top: 3rem;
+}
+
+
+
+
+.noori{
+   display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.ttp55 img{
+  width: 32.5rem;
+   height: 26rem;
+   border-radius: 20px;
+}
+.ttp55{
+    background-color: rgb(238, 237, 237);
+    /* box-shadow: 50px 20px 40px 10px; */
+    box-shadow: 0px 0px 30px rgba(38, 38, 38, 0.2);
+    border-radius:20px ;
+    padding: 0.5rem;
+}
+
+.ttp55 button{
+     width:8rem ;
+    height: 2rem;
+    border-radius: 2rem;
+    position: relative;
+    left:24rem ;
+    top: -1.5rem;
+}
+  
+
+ /* THIS IS SPISHAL SECTION  */
+
+.imges{
+    display: flex ;
+    /* justify-content: space-around; */
+    gap: 50px;
+    justify-content: center;
+    padding-bottom: 10rem;
+    height:400px ;
+    align-items: flex-end;
+}
+.imges img{
+    width: 70px;
+    height: 70px;
+    border-radius: 100px;
+}
+
+
+
+
+/* section  6 */
+
+
+
+.section6{    
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 10rem;
+    text-align: center;
+    line-height: 2.5rem;
+
+}
+
+.button11 button{
+    border: 1px solid;
+    border-radius: 4rem;
+    width: 6rem;
+    height: 2rem;
+}
+.button22 button{
+    border: 1px solid;
+    border-radius: 4rem;
+    width: 7rem;
+    height: 2rem; 
+    background-color: black;
+}
+.button22 button a{
+ color: white;
+}
+.header h1{
+      line-height: 5rem;
+  font-size: 3rem; 
+  color: rgb(101, 98, 98); 
+  
+}
+
+
+
+/* section 7 */
+
+
+.box66{    
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 10rem;
+    text-align: center;
+    line-height: 2.5rem;
+
+}
+
+.link11 button{
+    border: 0px;
+    border-radius: 4rem;
+    width: 6rem;
+    height: 2rem;
+}
+.link22 button{
+    border: 1px solid;
+    border-radius: 4rem;
+    width: 7rem;
+    height: 2rem; 
+    background-color: rgb(228, 224, 224);
+}
+.link22 button a{
+ color: rgb(0, 0, 0);
+}
+.hear h1{
+      line-height: 5rem;
+  font-size: 3rem; 
+  color: rgb(101, 98, 98); 
+  
+}
+
+
+
+/* <!-- section  88888 --> */
+.feature-row{
+    display: flex;
+    gap: 15rem;
+    
+    
+}
+
+.feature-images{
+    display: flex;  
+    gap: 3rem;
+    padding: 0;
+   
+}
+
+.card{
+    
+    
+    text-align:center;
+    box-shadow: 0px 0px 30px rgba(78, 72, 72, 0.2);
+    border-radius:20px;
+    width: 22rem;
+    padding-top: 40px;
+    height: 27rem;
+    margin-bottom: 4rem;
+    background-color: rgb(230, 229, 229);
+    
+}
+.card img{
+  width:20rem;
+    height: 22rem;
+    border-radius:10px;
+    
+   
+}
+.feature-text, h2{
+    line-height: 2rem;
+}
+.feature-text,h4{
+  position: relative;
+ top: -1rem; 
+ font-size: large; 
+}
+.feature-text button{
+     border: 0px;
+    border-radius: 4rem;
+    width: 6rem;
+    height: 2rem;
+}
+
+
+/* <!-- ntural cection --> */
+
+.boxparent{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.itemtext{
+   display: flex;
+   gap: 44rem;
+   
+}
+.itemtext button{
+ border-radius: 4rem;
+    width: 6rem;
+    height: 2rem;
+    
+}
+
+.parentimg{
+    display: flex;
+    
+    
+}
+.itemimg img{
+    width: 35rem;
+    height: 30rem;
+    border-radius: 1rem;
+}
+.itemheader{
+    background-color: rgba(236, 234, 234, 0.614);
+    padding: 3rem;
+    border-radius: 1rem;
+
+}
+
+
+.nooriparent{
+    margin-top: 2rem;
+    display: flex;
+    padding-top: 0.5rem; 
+     max-width: 72rem; 
+     
+
+}
+.itemnoori11{
+    background-color: rgb(226, 234, 231);
+     margin: 1rem;
+     border-radius: 0.3rem;
+     padding-bottom: 2rem;
+}
+.itemnoori11 img{
+    width: 23rem;
+    height: 20rem;
+    border-radius: 0.3rem;
+}
+.itemnoori11 button{
+    border-radius: 4rem;
+    width: 6rem;
+    height: 1.5rem;
+    border: none;
+    background-color: rgb(213, 213, 212);
+    position: relative;
+    top: 0.2rem;
+}
+.itemnoori11 h4{
+    position: relative;
+    top: 2rem;
+    color: rgb(71, 69, 69);
+}
+
+/* <!-- section 2334594u5309 --> */
+
+
+.parentbutton{
+    display: flex;
+    flex-direction: column;
+    margin-top: 8rem;
+    gap: 4rem;
+}
+.listbox h1{
+    line-height: 4rem;
+    color: rgb(90, 90, 90);
+    font-size: 3rem;
+}
+.listbox span{
+    color: rgb(155, 155, 155);
+}
+.listbox p{
+    text-align: center;
+    color: rgb(112, 110, 110);
+}
+.listbox button{
+    position: relative;
+    left: 12rem;
+    top: 2rem;
+     border-radius: 4rem;
+    width: 8rem;
+    height: 1.9rem;
+    
+
+}
+
+.tablebox{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    
+}
+.tablebox button{
+    width: 30rem;
+   height: 2.5rem;
+   border-radius: 0.5rem;
+   text-align: left;
+   padding-left:0.5rem ;
+   border:1px solid lightgray ;
+}
+
+/* <!-- noori baharam section --> */
+.bodcomeclass{
+    margin: 10rem 4rem 10rem 4rem ;
+    background-image: url(./imges/photo\ \(21\).png);
+    height: 25rem;
+    width: 67rem;
+    background-repeat: no-repeat;
+    border-radius:0.5rem ;
+    text-align: center;
+    line-height: 3.5rem;
+    padding: 4rem;
+    
+}
+
+
+
+.bodcomeclass h1{
+    color: rgb(79, 79, 79);
+    position: relative;
+    line-height: 4rem;
+    font-size: 2.6rem;
+
+}
+.bodcomeclass span{
+   color: rgb(131, 131, 131);
+}
+
+ .bodcomeclass button{
+    width: 6rem;
+   height: 2rem;
+   border-radius: 3rem;
+   text-align: center;
+   background-color: black;
+   position: relative;
+   top: 2rem;
+   right: 6rem;
+}
+.bodcomeclass a{
+    color: white;
+}
+.bodcomeclass img{
+    position: relative;
+    left: 4rem;
+    width: 13rem;
+}
+
+/* final section? */
+
+.parentfinal{
+    display: flex;
+    gap: 10rem;
+    margin: 7rem 0px 10rem 0px ;
+}
+
+.finlaitem111 {
+   position: relative;
+   right: 9rem;
+   top: 1rem;
+}
+.finlaitem111 img{
+    width: 45px;
+    border-radius: 20%;
+}
+.finlaitem111 p{
+    color: rgb(102, 102, 102);
+}
+.finlaitem222 h3{
+    line-height: 4rem;
+    color: rgb(109, 108, 108);
+}
+.finlaitem222 ul{
+display: flex;
+flex-direction: column;
+gap: 1.5rem;
+color: rgb(97, 99, 99);
+}
+.finish{
+    margin: 0;
+    padding: 0;
+}
+
+.finish h1{
+    font-size: 150px;
+       font-weight: bold;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        to bottom,
+        #080808 0%,
+        #dfdede 60%,
+        rgba(110, 108, 108, 0) 100%
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
